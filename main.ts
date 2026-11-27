@@ -16,9 +16,9 @@ referenceLight /= 5
 basic.forever(function () {
     actualLight = input.lightLevel()
     if (actualLight < referenceLight - thresholdLight) {
-        if (gameStart = true){
-            endGame()
+        if (gameStart === true){
             gameStart = false
+            endGame()
         }
     }
     else {
